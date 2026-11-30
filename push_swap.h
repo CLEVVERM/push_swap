@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/03 14:36:02 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 17:07:02 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 18:02:52 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 # include <unistd.h>
 # include <stdlib.h>
 # include <limits.h>
-# include <stdbool.h>
 # include "Libft/libft.h"
 # include "ft_printf/ft_printf.h"
 
@@ -72,7 +71,6 @@ void	bucket_sort(t_data *data);
 void	selection_sort(t_data *data);
 void	index_for_sorting(t_group *group);
 int		sorted(t_group *group);
-void	print_group(t_group *group);
 int		add_num(char *str, t_data *data);
 int		compere_flags(char *flag, t_data *data);
 int		check_duplicates(t_group *group);
