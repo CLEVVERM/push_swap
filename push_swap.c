@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/12 17:57:53 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/26 17:57:48 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 15:50:52 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ static void	adaptive_sort(t_data *data)
 		sa(data);
 		data->hardnes = "adaptive / O(n)";
 	}
-	else if (0.2 <= data->disorder && data->disorder <= 0.5 && data->a.size > 5)
+	else if (0.2 <= data->disorder && data->disorder < 0.5 && data->a.size > 5)
 	{
 		bucket_sort(data);
 		data->hardnes = "adaptive / O(n√n)";
@@ -39,7 +39,7 @@ static void	adaptive_sort(t_data *data)
 		radix_sort(data);
 		data->hardnes = "adaptive / O(n log n)";
 	}
-	else
+	else if (data->disorder != 0)
 	{
 		data->hardnes = "adaptive / O(n²)";
 		selection_sort(data);

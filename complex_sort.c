@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/18 17:38:38 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/26 18:10:26 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 15:46:13 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ void	radix_sort(t_data *data)
 	passed = 0;
 	if (amount == 0)
 		return ;
-	while (amount >> passed)
+	while ((amount - 1) >> passed)
 	{
 		i = 0;
 		while (i < amount)

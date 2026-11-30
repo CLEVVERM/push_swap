@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/03 14:36:02 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/26 17:48:22 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 15:41:55 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,6 @@ void	print_bench(t_data *data);
 void	free_split(char **split);
 void	sort_four_five(t_data *data);
 void	sort_three(t_data *data);
-void	ss_sort(t_data *data);
 void	radix_sort(t_data *data);
 void	manager_of_strategy(t_data *data);
 void	sort_b(t_data *data);
