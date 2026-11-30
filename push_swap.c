@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/12 17:57:53 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 17:48:34 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 17:58:54 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,5 +72,5 @@ void	manager_of_strategy(t_data *data)
 	else if (data->strategy == 3)
 		radix_sort(data);
 	else if (data->strategy == 0)
-		adaptive_sort(data);
+		adaptive_sort1(data);
 }
