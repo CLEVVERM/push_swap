@@ -6,13 +6,32 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/12 17:57:53 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 15:50:52 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 17:48:34 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	adaptive_sort(t_data *data)
+static void	adaptive_sort2(t_data *data)
+{
+	if (0.2 <= data->disorder && data->disorder < 0.5 && data->a.size > 5)
+	{
+		bucket_sort(data);
+		data->hardnes = "adaptive / O(n√n)";
+	}
+	else if (data->disorder >= 0.5)
+	{
+		radix_sort(data);
+		data->hardnes = "adaptive / O(n log n)";
+	}
+	else if (data->disorder != 0)
+	{
+		data->hardnes = "adaptive / O(n²)";
+		selection_sort(data);
+	}
+}
+
+static void	adaptive_sort1(t_data *data)
 {
 	if (data->a.size == 3 && data->disorder != 0)
 	{
@@ -29,21 +48,8 @@ static void	adaptive_sort(t_data *data)
 		sa(data);
 		data->hardnes = "adaptive / O(n)";
 	}
-	else if (0.2 <= data->disorder && data->disorder < 0.5 && data->a.size > 5)
-	{
-		bucket_sort(data);
-		data->hardnes = "adaptive / O(n√n)";
-	}
-	else if (data->disorder >= 0.5)
-	{
-		radix_sort(data);
-		data->hardnes = "adaptive / O(n log n)";
-	}
-	else if (data->disorder != 0)
-	{
-		data->hardnes = "adaptive / O(n²)";
-		selection_sort(data);
-	}
+	else
+		adaptive_sort2(data);
 }
 
 static void	hardnes_for_bench(t_data *data)

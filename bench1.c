@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        ::::::::            */
-/*   bench.c                                            :+:    :+:            */
+/*   bench1.c                                           :+:    :+:            */
 /*                                                     +:+                    */
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/25 16:25:40 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 15:56:10 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 17:06:44 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static void	print_disorder(t_data *data)
+void	print_disorder(t_data *data)
 {
 	int	first2digit;
 	int	last2digit;
@@ -31,21 +31,22 @@ static void	print_disorder(t_data *data)
 	ft_putchar_fd('\n', 2);
 }
 
-static void	print_strategy(t_data *data)
+void	print_strategy(t_data *data)
 {
 	ft_putstr_fd("strategy: ", 2);
 	if (data->hardnes != NULL)
 		ft_putstr_fd(data->hardnes, 2);
 	else
 		ft_putstr_fd("sorted", 2);
-	ft_putchar_fd('\n', 2); 
+	ft_putchar_fd('\n', 2);
 }
 
-static void	print_total_ops(t_data *data)
+void	print_total_ops(t_data *data)
 {
 	int	sum;
 	int	sum2;
 	int	sum3;
+
 	sum = data->pa_c + data->pb_c + data->sa_c + data-> sb_c + data->ss_c;
 	sum2 = sum + data->ra_c + data->rb_c + data->rr_c;
 	sum3 = sum2 + data->rra_c + data->rrb_c + data->rrr_c;
@@ -54,7 +55,7 @@ static void	print_total_ops(t_data *data)
 	ft_putchar_fd('\n', 2);
 }
 
-static void	print_ops(t_data *data)
+void	print_ops1(t_data *data)
 {
 	ft_putstr_fd("[bench] ", 2);
 	ft_putstr_fd("sa: ", 2);
@@ -68,6 +69,10 @@ static void	print_ops(t_data *data)
 	ft_putstr_fd(" pb: ", 2);
 	ft_putnbr_fd(data->pb_c, 2);
 	ft_putchar_fd('\n', 2);
+}
+
+void	print_ops2(t_data *data)
+{
 	ft_putstr_fd("[bench] ", 2);
 	ft_putstr_fd("ra: ", 2);
 	ft_putnbr_fd(data->ra_c, 2);
@@ -82,15 +87,4 @@ static void	print_ops(t_data *data)
 	ft_putstr_fd(" rrr: ", 2);
 	ft_putnbr_fd(data->rrr_c, 2);
 	ft_putchar_fd('\n', 2);
-}
-
-void	print_bench(t_data *data)
-{
-	ft_putstr_fd("[bench] ", 2);
-	print_disorder(data);
-	ft_putstr_fd("[bench] ", 2);
-	print_strategy(data);
-	ft_putstr_fd("[bench] ", 2);
-	print_total_ops(data);
-	print_ops(data);
 }

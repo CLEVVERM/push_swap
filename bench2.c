@@ -1,18 +1,24 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        ::::::::            */
-/*   superpuper_simple_sort.c                           :+:    :+:            */
+/*   bench2.c                                           :+:    :+:            */
 /*                                                     +:+                    */
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
-/*   Created: 2026/11/25 14:10:59 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/26 15:22:53 by msotnych      ########   odam.nl         */
+/*   Created: 2026/11/30 17:04:34 by msotnych      #+#    #+#                 */
+/*   Updated: 2026/11/30 17:07:25 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "push_swap.h"
+#include "push_swap.h"
 
-// void superpuper_simple_sort(t_data *data)
-// {
-	
-// }
+void	print_bench(t_data *data)
+{
+	ft_putstr_fd("[bench] ", 2);
+	print_disorder(data);
+	ft_putstr_fd("[bench] ", 2);
+	print_strategy(data);
+	ft_putstr_fd("[bench] ", 2);
+	print_total_ops(data);
+	print_ops(data);
+}

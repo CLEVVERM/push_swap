@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/09 16:57:02 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/27 18:19:50 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 16:54:55 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,6 @@ int	main(int argc, char *argv[])
 	t_data	data;
 
 	ft_bzero(&data, sizeof(t_data));
-	
 	if (argc < 2)
 		return (0);
 	if (pars(argc, argv, &data) == 0)
@@ -53,7 +52,7 @@ int	main(int argc, char *argv[])
 		print_bench(&data);
 	free_group(&data.a);
 	free_group(&data.b);
-	return(0);
+	return (0);
 }
 
 //Elsi vdrug zahotim cherez random chsila testitj.

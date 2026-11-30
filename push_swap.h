@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/03 14:36:02 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 15:41:55 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 17:07:02 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,6 +56,11 @@ typedef struct s_data
 	int		bench;
 }	t_data;
 
+void	print_ops2(t_data *data);
+void	print_ops1(t_data *data);
+void	print_disorder(t_data *data);
+void	print_strategy(t_data *data);
+void	print_total_ops(t_data *data);
 void	print_bench(t_data *data);
 void	free_split(char **split);
 void	sort_four_five(t_data *data);
