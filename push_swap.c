@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/12 17:57:53 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 17:58:54 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/11/30 18:07:48 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,6 +65,8 @@ static void	hardnes_for_bench(t_data *data)
 void	manager_of_strategy(t_data *data)
 {
 	hardnes_for_bench(data);
+	if (data->disorder == 0)
+		return ;
 	if (data->strategy == 1)
 		selection_sort(data);
 	else if (data->strategy == 2)
