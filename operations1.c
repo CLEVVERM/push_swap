@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/10 14:56:09 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/12/01 15:01:46 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/12/01 15:58:21 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,5 +55,5 @@ void	pb(t_data *data)
 		return ;
 	push_to_other(&data->a, &data->b);
 	data->pb_c++;
-	print_ops_fd("pa\n");
+	print_ops_fd("pb\n");
 }
