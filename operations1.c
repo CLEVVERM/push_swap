@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/10 14:56:09 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/17 15:13:13 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/12/01 15:01:46 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	sa(t_data *data)
 		return ;
 	swap(&data->a);
 	data->sa_c++;
-	write(1, "sa\n", 3);
+	print_ops_fd("sa\n");
 }
 
 void	sb(t_data *data)
@@ -27,7 +27,7 @@ void	sb(t_data *data)
 		return ;
 	swap(&data->b);
 	data->sb_c++;
-	write(1, "sb\n", 3);
+	print_ops_fd("sb\n");
 }
 
 void	ss(t_data *data)
@@ -37,7 +37,7 @@ void	ss(t_data *data)
 	swap(&data->a);
 	swap(&data->b);
 	data->ss_c++;
-	write(1, "ss\n", 3);
+	print_ops_fd("ss\n");
 }
 
 void	pa(t_data *data)
@@ -46,7 +46,7 @@ void	pa(t_data *data)
 		return ;
 	push_to_other(&data->b, &data->a);
 	data->pa_c++;
-	write(1, "pa\n", 3);
+	print_ops_fd("pa\n");
 }
 
 void	pb(t_data *data)
@@ -55,5 +55,5 @@ void	pb(t_data *data)
 		return ;
 	push_to_other(&data->a, &data->b);
 	data->pb_c++;
-	write(1, "pb\n", 3);
+	print_ops_fd("pa\n");
 }

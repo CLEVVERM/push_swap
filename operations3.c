@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/11 15:37:53 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/25 13:56:56 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/12/01 15:00:59 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ void	rrr(t_data *data)
 	rrotate(&data->a);
 	rrotate(&data->b);
 	data->rrr_c++;
-	write(1, "rrr\n", 4);
+	print_ops_fd("rrr\n");
 }
 
 void	free_split(char **split)
@@ -35,4 +35,9 @@ void	free_split(char **split)
 		c++;
 	}
 	free(split);
+}
+
+void	print_ops_fd(char *ops)
+{
+	ft_putstr_fd(ops, 1);
 }

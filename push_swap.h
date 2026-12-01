@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/03 14:36:02 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/30 18:02:52 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/12/01 15:04:15 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,6 +62,7 @@ void	print_strategy(t_data *data);
 void	print_total_ops(t_data *data);
 void	print_bench(t_data *data);
 void	free_split(char **split);
+int		total_ops_counter(t_data *data);
 void	sort_four_five(t_data *data);
 void	sort_three(t_data *data);
 void	radix_sort(t_data *data);
@@ -80,6 +81,7 @@ t_node	*new_one(int data);
 void	free_group(t_group *group);
 void	add_bottom(t_group *group, t_node *node);
 void	free_both(t_group *a, t_group *b);
+void	print_ops_fd(char *ops);
 void	sa(t_data *data);
 void	sb(t_data *data);
 void	ss(t_data *data);

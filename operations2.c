@@ -6,7 +6,7 @@
 /*   By: msotnych <msotnych@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2026/11/11 15:37:28 by msotnych      #+#    #+#                 */
-/*   Updated: 2026/11/26 17:50:32 by msotnych      ########   odam.nl         */
+/*   Updated: 2026/12/01 15:04:35 by msotnych      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	ra(t_data *data)
 		return ;
 	rotate(&data->a);
 	data->ra_c++;
-	write(1, "ra\n", 3);
+	print_ops_fd("ra\n");
 }
 
 void	rb(t_data *data)
@@ -27,7 +27,7 @@ void	rb(t_data *data)
 		return ;
 	rotate(&data->b);
 	data->rb_c++;
-	write(1, "rb\n", 3);
+	print_ops_fd("rb\n");
 }
 
 void	rr(t_data *data)
@@ -37,7 +37,7 @@ void	rr(t_data *data)
 	rotate(&data->a);
 	rotate(&data->b);
 	data->rr_c++;
-	write(1, "rr\n", 3);
+	print_ops_fd("rr\n");
 }
 
 void	rra(t_data *data)
@@ -46,7 +46,7 @@ void	rra(t_data *data)
 		return ;
 	rrotate(&data->a);
 	data->rra_c++;
-	write(1, "rra\n", 4);
+	print_ops_fd("rra\n");
 }
 
 void	rrb(t_data *data)
@@ -55,5 +55,5 @@ void	rrb(t_data *data)
 		return ;
 	rrotate(&data->b);
 	data->rrb_c++;
-	write(1, "rrb\n", 4);
+	print_ops_fd("rrb\n");
 }
